@@ -32,8 +32,8 @@ A dual-app ecosystem (Web + Mobile) built to digitalize personal coaching — ce
 
 | Week | Dates | Activity / Milestone | Status | Work Days |
 |------|------------------------|-----------------------------------------------|-----------|-----------|
-| W1 | 06.04 – 17.04.2026 | **Sprint 1: Web** | 🟢 Active | 10 days |
-| W2 | 20.04 – 24.04.2026 | **Vacation** (IT-wave) | 🟡 Vacation | — |
+| W1 | 06.04 – 17.04.2026 | **Sprint 1: part 1** | 🟢 Active | 10 days |
+| W2 | 20.04 – 24.04.2026 | **sprint 1: part 2** | 🟢 Active | 5 days |
 | W3 | 27.04 – 01.05.2026 | **Deployment + Installation** | ⏳ Upcoming | 5 days |
 | W4 | 04.05 – 08.05.2026 | **Vacation** | 🟡 Vacation | — |
 | W5 | 11.05 – 15.05.2026 | **Sprint 2: Advanced functions** | ⏳ Upcoming | 5 days |

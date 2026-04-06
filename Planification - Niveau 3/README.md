@@ -32,27 +32,26 @@ A dual-app ecosystem (Web + Mobile) built to digitalize personal coaching — ce
 
 | Week | Dates | Activity / Milestone | Status | Work Days |
 |------|------------------------|-----------------------------------------------|-----------|-----------|
-| W1 | 06.04 – 10.04.2026 | **Sprint 1: Web (Part 1)** | 🟢 Active | 5 days |
-| W2 | 13.04 – 17.04.2026 | **Vacation** (IT-wave) | 🟡 Vacation | — |
-| W3 | 20.04 – 24.04.2026 | **Sprint 1: Web (Part 2)** → Completed | ⏳ Upcoming | 5 days |
-| W4 | 27.04 – 01.05.2026 | **Deployment + Installation** | ⏳ Upcoming | 5 days |
-| W5 | 04.05 – 08.05.2026 | **Vacation** | 🟡 Vacation | — |
-| W6 | 11.05 – 15.05.2026 | **Sprint 2: Advanced functions** | ⏳ Upcoming | 5 days |
-| W7 | 18.05 – 22.05.2026 | **Réseau** (Network / Infrastructure) | ⏳ Upcoming | 5 days |
-| W8 | 25.05 – 29.05.2026 | **Veille** (Tech watch) | ⏳ Upcoming | 5 days |
+| W1 | 06.04 – 17.04.2026 | **Sprint 1: Web** | 🟢 Active | 10 days |
+| W2 | 20.04 – 24.04.2026 | **Vacation** (IT-wave) | 🟡 Vacation | — |
+| W3 | 27.04 – 01.05.2026 | **Deployment + Installation** | ⏳ Upcoming | 5 days |
+| W4 | 04.05 – 08.05.2026 | **Vacation** | 🟡 Vacation | — |
+| W5 | 11.05 – 15.05.2026 | **Sprint 2: Advanced functions** | ⏳ Upcoming | 5 days |
+| W6 | 18.05 – 22.05.2026 | **Réseau** (Network / Infrastructure) | ⏳ Upcoming | 5 days |
+| W7 | 25.05 – 29.05.2026 | **Veille** (Tech watch) | ⏳ Upcoming | 5 days |
 
 ---
 
 ## 🏃 Sprints
 
 ### Sprint 1 — Web
-- **Weeks:** W1 (06.04–10.04) + W3 (20.04–24.04)
+- **Weeks:** W1 (06.04–17.04)
 - **Working days:** 10 days
 - **Mobile:** ✅ Completed & Validated
 - **Web Part 1:** In Progress
 - **Web Part 2:** Upcoming (after vacation)
 
-### Sprint 2 — Advanced Functions
+### Sprint 2 — Advanced Functions   
 - **Week:** W6 (11.05–15.05)
 - **Working days:** 5 days
 - **Scope:** Advanced features (Web + other)

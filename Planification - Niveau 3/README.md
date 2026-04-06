@@ -27,7 +27,7 @@ A dual-app ecosystem (Web + Mobile) built to digitalize personal coaching — ce
 | Vacation days | 10 days |
 
 ---
-
+ 
 ## 📅 Project Timeline
 
 | Week | Dates | Activity / Milestone | Status | Work Days |
